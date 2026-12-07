@@ -68,7 +68,8 @@ An online workout package picked with a slider: price in euro and Bulgarian lev,
 ![Free first workout](screenshots/free-first-workout.webp)
 The first workout is free, with an account and no card required.
 
-![Session calendar on mobile](screenshots/mobile-calendar.webp)
+<img src="screenshots/mobile-calendar.webp" alt="Session calendar on mobile" width="300">
+
 The session calendar and the day's session on a phone.
 
 ## About
